@@ -1,1 +1,3 @@
-Welcome to the cursada-2024 wiki!
+# Wiki Java/OOP/Estructuras de Datos
+
+Bienvenidos al apunte colaborativo de la materia
