@@ -1,0 +1,1 @@
+![image](https://github.com/INGCOM-UNRN-PII/cursada-2024/assets/56625/9eb210b4-29b8-4c98-971c-e9509a68cf55)
